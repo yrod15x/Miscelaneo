@@ -1,8 +1,8 @@
 class Mover{
     constructor(mass){
         this.mass = mass;
-        //Tomar la masa como escala para radio el radio del objeto mass = pi*r^2. 10 para escalar  
-        this.radio = sqrt(this.mass) * 10;
+        //Tomar la masa como escala para el radio del objeto mass = pi*r^2. 10 para escalar  
+        this.radio = sqrt(this.mass) * 10   ;
         this.position = createVector(random(this.radio * 2, width), 
         random(this.radio * 2, height / 2));
         this.velocity = createVector(0, 0);
